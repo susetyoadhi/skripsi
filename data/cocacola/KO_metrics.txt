@@ -1,0 +1,6 @@
+eval_mae_timesfm: 0.03555007712545225
+eval_mae_covariate: 0.03853747825149982
+eval_mse_timesfm: 0.012596750404756312
+eval_mse_covariate: 0.0055964488182432374
+eval_r2_timesfm: 0.8532079870635725
+eval_r2_covariate: 0.934783657615743
